@@ -1,0 +1,420 @@
+/* ===== TYPOGRAPHY SYSTEM ===== */
+:root {
+    /* Font sizes - using clamp for responsive design */
+    --text-xs: 0.75rem;
+    /* 12px */
+    --text-sm: 0.875rem;
+    /* 14px */
+    --text-base: 1rem;
+    /* 16px */
+    --text-lg: 1.125rem;
+    /* 18px */
+    --text-xl: 1.25rem;
+    /* 20px */
+    --text-2xl: 1.5rem;
+    /* 24px */
+    --text-3xl: 2.25rem;
+    /* 36px */
+    --text-4xl: 2.5rem;
+    /* 48px */
+    --text-5xl: 3.5rem;
+    /* 56px */
+    --text-6xl: 4rem;
+    /* 64px */
+    --text-7xl: 8rem;
+    /* 128px */
+
+    /* Line heights */
+    --leading-tight: 0.5;
+    --leading-normal: 1;
+    --leading-relaxed: 1.5;
+
+    /* Font weights */
+    --weight-light: 300;
+    --weight-normal: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --weight-bold: 700;
+
+    /* Letter spacing */
+    --tracking-tight: -0.025em;
+    --tracking-normal: 0;
+    --tracking-wide: 0.025em;
+
+    /* Colors */
+    --color-primary: #222222;
+    --color-secondary: #232323;
+    --color-text: #909090;
+    --color-accent: #D8FF9A;
+    --color-green: #B8FF48;
+    --color-darkGreen: #6BA50F;
+    --color-softGreen: #F0FFD9;
+    --color-lightGray1: #FDFDFD;
+    --color-lightGray2: #F8F8F8;
+    --color-border: #E2E2E2;
+    --color-mainBackground: #EFF5F0;
+    --color-variantBackground: #DDEADE;
+    --color-shadow: #a7ac9f80;
+    --color-white: #FFFFFF;
+}
+
+/* текст */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    line-height: var(--leading-normal);
+    margin: 0;
+}
+
+h1 {
+    font-size: var(--text-6xl);
+}
+
+h2 {
+    font-size: var(--text-5xl);
+}
+
+h3 {
+    font-size: var(--text-4xl);
+}
+
+h4 {
+    font-size: var(--text-3xl);
+}
+
+h5 {
+    font-size: var(--text-2xl);
+}
+
+h6 {
+    font-size: var(--text-xl);
+}
+
+.text_sub-title {
+    font-size: var(--text-base);
+    line-height: var(--leading-tight);
+}
+
+.text_body-1 {
+    font-size: var(--text-lg);
+    line-height: var(--leading-relaxed);
+}
+
+.text_body-2 {
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+}
+
+.text_body-3 {
+    font-size: var(--text-sm);
+    line-height: var(--leading-relaxed);
+}
+
+.text_quote {
+    font-size: var(--text-4xl);
+    line-height: var(--leading-tight);
+}
+
+.text_caption-1 {
+    font-size: var(--text-xs);
+    line-height: var(--leading-normal);
+}
+
+.text_caption-2 {
+    font-size: var(--text-xs);
+    line-height: var(--leading-normal);
+}
+
+.text_button {
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
+}
+
+.text_display-1 {
+    font-size: var(--text-7xl);
+    line-height: var(--leading-normal);
+}
+
+body {
+    font-family: "Manrope", sans-serif;
+    background: none;
+}
+
+main {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+svg {
+    color: #9bca58
+}
+
+.btn-general {
+    background-color: rgb(68, 68, 68);
+    border-radius: 1.5em;
+    box-shadow: 5px 5px 10px #a7ac9f80;
+    color: #B8FF48;
+}
+
+.btn-general:hover {
+    background-color: rgb(68, 68, 68);
+    border-radius: 1.5em;
+    box-shadow: 5px 5px 10px var(--color-secondary);
+    color: var(--color-secondary);
+}
+
+.btn-accent {
+    background-color: var(--color-accent);
+    border-radius: 1.5rem;
+    box-shadow: 5px 5px 10px var(--color-shadow);
+    color: var(--color-secondary);
+}
+
+.btn-accent:hover {
+    background-color: rgb(68, 68, 68);
+    border-radius: 1.5em;
+    box-shadow: 5px 5px 10px (--color-shadow);
+    color: #B8FF48;
+}
+
+.btn-signUp {
+    outline: 1px solid #9bca58;
+    border-radius: 1.5em;
+}
+
+.btn-signUp:hover {
+    outline: 1px solid #e9ffc9;
+    font-weight: bolder;
+    background-color: #9aca588a;
+}
+
+.card-profile {
+    border: 1px solid #cecece;
+    border-radius: 0.75rem;
+    padding: 1rem 1rem 0.25rem 1rem;
+    margin-top: 1rem;
+    height: 20rem;
+    box-shadow: 5px 5px 10px #a7ac9f80;
+}
+
+.card-services {
+    background-color: #F8F8F8;
+    border: 1px solid #cecece;
+    border-radius: 0.75rem;
+    padding: 1rem 1rem 0.25rem 1rem;
+    margin-top: 1rem;
+    height: auto;
+    box-shadow: 5px 5px 10px #a7ac9f80;
+}
+
+.accordion {
+    --bs-accordion-bg: #f3f3f3;
+    --bs-accordion-border-color: #cecece;
+    --bs-accordion-btn-color: #222222;
+    --bs-accordion-btn-bg: #ffffff;
+    --bs-accordion-btn-focus-border-color: #a4dbc4;
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(121, 141, 126, 0.24);
+    --bs-accordion-active-color: #232323;
+    --bs-accordion-active-bg: #f8ffed;
+    --bs-accordion-btn-focus-box-shadow: 0 5px 10px 5px rgba(0, 0, 0, 0.1), 0 -5px 10px 5px rgba(0, 0, 0, 0.1);
+}
+
+.slide-backgraund-green {
+    background: #FFF;
+    background: linear-gradient(180deg, rgba(238, 244, 233, 1) 0%, rgba(221, 234, 222, 1) 10%, rgba(221, 234, 222, 1) 90%, rgba(238, 244, 233, 1) 100%);
+}
+
+.whiteBackground {
+    background-color: #fff;
+}
+
+.greanBackground {
+    background-color: #fff;
+}
+
+.card-profile-light-grey {
+    background-color: #f3f3f3;
+}
+
+.card-profile-green {
+    background-color: #f8ffed;
+}
+
+.custom-footer {
+    background-color: #ebdddf;
+    color: rgb(114, 114, 114);
+    height: 420px;
+}
+
+.navbar {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 100%);
+    height: 140px;
+}
+
+.icon-link {
+    color: white;
+    text-decoration: none;
+}
+
+.container-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    padding: 2rem 0;
+    margin: 0 10%;
+}
+
+.slide-page {
+    padding: 0 0 1rem 0;
+    min-height: auto;
+    height: auto;
+}
+
+.slide__border--bottom {
+    position: relative;
+}
+
+.slide__border--bottom::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 25%;
+    /* Центрирование: (100% - 50%) / 2 = 25% */
+    width: 50%;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(238, 244, 233, 1) 0%, rgb(124, 124, 124) 50%, rgba(238, 244, 233, 1) 100%);
+}
+
+.js-slider {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.js-slider-homepage {
+    position: relative;
+    top: 10vh;
+    width: 50%;
+    height: 50vh;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.slides-container {
+    display: flex;
+    /* transition: opasity 1s ease-in-out; */
+    width: 100%;
+}
+
+.title-card {
+    color: var(--color-lightGray1);
+    object-fit: cover;
+    width: 200px;
+    text-shadow: 2px 2px 5px black;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    object-fit: cover;
+}
+
+.title-card.active {
+    opacity: 1;
+}
+
+.title-card.prev {
+    opacity: 0;
+}
+
+.slide {
+    min-width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+    color: white;
+}
+
+.slider-arrows {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+}
+
+.arrow {
+    background-color: rgb(34, 34, 34, 0);
+    color: var(--color-text);
+    border: none;
+    border-radius: 100%;
+    padding: 5px 15px;
+    cursor: pointer;
+    font-size: 2rem;
+}
+
+.arrow:hover {
+    color: var(--color-primary);
+}
+
+.next {
+    position: relative;
+    left: 15px
+}
+
+.prev {
+    position: relative;
+    left: -20px
+}
+
+.review-title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.75rem;
+}
+
+.review-card {
+    flex: 0 0 calc(100% / 3);
+    max-width: calc(100% / 3);
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+}
+
+.slide-content {
+    border: 1px solid var(--bs-accordion-border-color);
+    border-radius: 1rem;
+    box-sizing: border-box;
+    background-color: var(--color-mainBackground);
+    min-width: 80%;
+    min-height: 90%;
+    margin: 50px;
+    padding: 30px;
+
+}
+
+.invisible {
+    visibility: hidden;
+}
+
+
+@media (max-width: 768px) {
+
+    .container-wrapper {
+        margin: 0 1%;
+    }
+
+    .card-services,
+    .card-profile {
+        height: auto;
+    }
+}
